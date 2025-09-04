@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./vendor/bs/bs.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>SMKN4 Tasikmalaya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 2px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c5282;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #2c5282;
+            margin: 20px 0 10px 0;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h3 {
+            color: #141414;
+            margin: 15px 0 10px 0;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .logo img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            
+        }
+        
+        .school-image {
+            width: 100%;
+            margin: 20px 0;
+        }
+        
+        .school-image img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 0 auto;
+            border-radius: 8px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 5px;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-card {
+            background: #757779;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2c5282;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #a7d6f5;
+            border-radius: 8px;
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>PROFIL SMK NEGRI 4 TASIKMALAYA</h1>
+        <p>"SMK BISA SMK HEBAT!"</p>
+    </header>
+
+    <div class="logo">
+        <img width="4%" src="https://upload.wikimedia.org/wikipedia/id/9/9e/Logo_SMK_Negeri_4_Tasikmalaya.png" alt="Deskripsi gambar">
+    </div>
+
+    <!-- Tentang Sekolah -->
+    <section>
+        <h2>Kepala Sekolah</h2>
+        
+        <div class="school-image">
+            <img src="kepsek.jpeg" alt="Gedung sekolah dengan taman hijau dan bangunan bersih" />
+        </div>
+        
+        <h3>Sejarah</h3>
+        <p>Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya. Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut. Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012</p>
+
+    <!-- Visi dan Misi -->
+    <section>
+        <h2>Visi dan Misi</h2>
+        <header>
+        <h3>Visi</h3>
+        <p>""TERWUJUDNYA LULUSAN YANG CERDAS, AKTIF, KOMPETITIF, ADAPTIF DAN PRODUKTIF, BERLANDASKAN IMAN DAN TAKWA"
+"(CAKAP BERIMTAK)"</p>
+        </header>
+        
+        <h3>Misi</h3>
+        <ul>
+            <li>1. Menyiapkan Sumber Daya Manusia yang cerdas dan kompeten baik hardskill maupun softskill</li>
+            <li>2. Meningkatkan dan mengembangkan aktifitas serta kreatifitas seluruh warga sekolah dalam berbagai kegiatan positif</li>
+            <li>3. Mewujudkan manajemen pengelolaan yang efektif, efesien, transparan, akuntabel dan layanan prima </li>
+            <li>4. Menumbuhkan dan mengembangkan potensi dan kemampuan Sumber Daya Manusia yang berdaya saing tinggi melalui berbagai kegiatan akademik maupun non akademik </li>
+            <li>5. Menyelenggarakan berbagai program kegiatan dalam upaya meningkatkan Sumber Daya Manusia yang mampu menyesuaikan dengan perkembangan </li>
+            <li>6. Mengembangkan sarana prasarana dan lingkungan sekolah yang menyenangkan sebagai wadah menumbuhkembangkan daya kreasi dan inovasi untuk menghasilkan produk teknologi tepat guna </li>
+            <li>7. Membangun jiwa wirausaha yang handal melalui pembelajaran Teaching Factory (TEFA) dan Kelas Industri </li>
+            <li>8. Menjalin dan mengembangkan kemitraan dengan Industri dan Dunia Kerja (IDUKA) serta lembaga lainnya yang relevan </li>
+            <li>9. Menanamkan dan membudayakan sikap dan perilaku yang baik pada aktivitas di sekolah maupun dalam kehidupan sehari-hari </li>
+        </ul>
+    </section>
+
+    <!-- Kontak -->
+    <section>
+        <h2>Identittas Sekolah</h2>
+        
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3>Nama Sekolah</h3>
+                <p>SMK NEGRI 4 TASIKMALAYA</p>
+            </div>
+            <div class="contact-card">
+                <h3>Alamat</h3>
+                <p>Jalan Depok RT 02 RW 05<br>Kota Tasikmalaya</p>
+            </div>
+            <div class="contact-card">
+                <h3>Nomor Statistik</h3>
+                <p>401327810004</p>
+            </div>
+            <div class="contact-card">
+                <h3>NPSN</h3>
+                <p>20276063</p>
+            </div>
+            
+            <div class="contact-card">
+                <h3>Telepon</h3>
+                <p>+(62)265312059</p>
+            </div>
+            
+            <div class="contact-card">
+                <h3>Email</h3>
+                <p>info@smkn4tsm.sch.id</p>
+            </div>
+        </div>
+    </section>
+<!-- SECTION FOOTTER -->
+       <div class="row mt-5">
+            <div class="col-lg-12">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="card text-center border-0">
+                            <div class="card-body mt-5">
+                               <h3><i class="bi bi-geo-alt-fill"></i>Peta</h3>
+                               <hr>
+                               <div >
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.213163631724!2d108.25189907506072!3d-7.3299399720900285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1755672203654!5m2!1sid!2sid" width="50%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                               </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="card  border-0">
+                            <div class="card-body mt-5">
+                              <h3><i class="bi bi-envelope-at"></i>Kontak</h3>
+                              <hr>
+                              <p class="bi bi-telephone m-1">   0265312059  </p>
+                              <p class="bi bi-envelope">  info@smkn4-tsm.sch.id </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="card  border-0">
+                            <div class="card-body mt-5">
+                                <h3><i class="bi bi-link-45deg">Tautan</i></h3>
+                                <hr>
+                                <a class="text-black text-decoration-none" href="https://kemendikdasmen.go.id/">Kemendikbud</a>
+                                <br>
+                                <a class="text-black text-decoration-none" href="https://disdik.jabarprov.go.id/">Disdik</a>
+                                <br>
+                                <a class="text-black text-decoration-none" href="https://id.wikipedia.org/wiki/Jawa_Barat">Provinsi Jabar</a>
+                                <br>
+                                <a class="text-black text-decoration-none" href="https://info.gtk.dikdasmen.go.id/">Ruang Gtk</a>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="text-center mt-5">
+                        <small>© 2025 ALL rights reserve. dibuat oleh farida arriani</small>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+        
+    </div>
+</body>
+</html>
